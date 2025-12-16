@@ -1,2 +1,1 @@
-puppy
 # fluffy-waddle
